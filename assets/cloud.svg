@@ -1,1 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="40" height="30" viewBox="0 0 40 30" fill="none"><path d="M10.7 24.5a7.1 7.1 0 0 1-.5-14.2 10.1 10.1 0 0 1 19.3 1.2 6.6 6.6 0 1 1 .8 13z" stroke="#648fa3" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="62" viewBox="0 0 128 62" fill="none">
+  <title>A little cloud in blue ink</title>
+  <path d="M22 49c-6-1-10-5-10-11 0-7 6-13 14-13 3-9 12-14 21-11C52 6 62 3 71 6c8 2 14 8 16 15 7-3 15 0 19 7 8-1 14 4 14 10 0 8-8 12-18 12-11 1-19-1-29 1-13 3-24 0-32 0-8 0-14 1-19-2Z" fill="#e1eff0" stroke="#688999" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M17 39c7 3 13 3 18 2 6 5 15 3 21 3 8 2 14 1 19 0 12-2 17 2 25 0 8 0 12-2 16-6-1 6-6 10-15 10-9 1-19-1-29 1-11 2-23 0-31 0-9 0-18 1-24-4Z" fill="#b9d8de"/>
+  <g stroke="#456778" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 46c-5-3-7-7-5-12m12-6c2-7 9-12 16-12m7-2c5-6 12-8 19-6m17 14c-1-4-3-7-6-9m25 18c-2-4-5-7-10-8" stroke-width="1.25"/>
+    <path d="m27 43 2-3m3 4 3-4m3 5 3-4m5 5 2-3m46 2 3-3m2 3 3-3" stroke-width="1.15"/>
+  </g>
+  <path d="M23 53c7 2 12 1 18 1m5 0 5 1" stroke="#7798a6" stroke-width="1.1" stroke-linecap="round"/>
+</svg>
