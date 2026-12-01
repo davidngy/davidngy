@@ -1,16 +1,15 @@
-# Hey, I'm David. <img src="./assets/cloud.svg" width="36" alt="">
+# Hey, I'm David. <img src="./assets/cloud.svg" width="94" alt="">
 
-I'm a software engineering student at 42 Heilbronn. I like questions I can work through in code. What happens to the bytes after a newline? How does a restaurant order stay tied to the right table?
+I study software engineering at 42 Heilbronn. These days I write a lot of C. I'm also interested in how backend applications fit together and the cloud infrastructure they run on.
 
-My main interests are backend development, software architecture and cloud infrastructure.
+## On my desk
 
-## What I'm working on
+**[Push_swap](https://github.com/davidngy/42-common-core)** gives me two stacks and a handful of moves to sort a list of integers. In one batch of runs, sorting 500 numbers took around 11,700 moves. The question I'm working on now is where all those moves go.
 
-- [42 Common Core](https://github.com/davidngy/42-common-core) — I'm working on Push_swap, counting how many stack operations it takes to sort a shuffled input.
-- [OrderSystem](https://github.com/davidngy/OrderSystem) — My family's experience with restaurant ordering systems made me curious enough to build one. The project brings tables, menu items and orders together in a TypeScript app.
+**[OrderSystem](https://github.com/davidngy/OrderSystem)** started with my family's experience using ordering systems in restaurants. Say someone at table four orders another drink. Does the app need a new order, or just another item on the open one? That's a small decision you can follow from the table route down to the database.
 
-## Selected work
+## Worth a look
 
-- [Libft](https://github.com/davidngy/Libft) — String, memory and linked-list functions written in C at 42.
-- [TerminalPortfolio](https://github.com/davidngy/TerminalPortfolio) — A browser portfolio you explore by typing commands like `help` and `projects`.
-- [Chirpy](https://github.com/davidngy/Chirpy) — A Boot.dev project where I built a TypeScript API for short posts, with access and refresh tokens.
+- **[Libft](https://github.com/davidngy/Libft)** is my C library from 42. A small place to start is [`ft_memmove`](https://github.com/davidngy/Libft/blob/main/ft_memmove.c). When the source and destination overlap, the direction you copy in matters.
+- **[TerminalPortfolio](https://github.com/davidngy/TerminalPortfolio)** is a portfolio with a prompt. Type `help` to get your bearings or `projects` to look around.
+- **[Chirpy](https://github.com/davidngy/Chirpy)** is a TypeScript API I built in a Boot.dev course. You can follow a short post from an HTTP request to a row in PostgreSQL.
