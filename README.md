@@ -1,15 +1,26 @@
-# Hey, I'm David. <img src="./assets/cloud.svg" width="94" alt="">
+![A little terminal overlooking a mountain lake at sunset](./assets/workbench.svg)
 
-I study software engineering at 42 Heilbronn. These days I write a lot of C. I'm also interested in how backend applications fit together and the cloud infrastructure they run on.
+# Hey, I'm David.
 
-## On my desk
+I study software engineering at 42 Heilbronn. Most days I'm somewhere between a C buffer and a Python garden. Outside 42, I like building backend applications and figuring out how the pieces fit together.
 
-**[Push_swap](https://github.com/davidngy/42-common-core)** gives me two stacks and a handful of moves to sort a list of integers. In one batch of runs, sorting 500 numbers took around 11,700 moves. The question I'm working on now is where all those moves go.
+## My 42 curriculum
 
-**[OrderSystem](https://github.com/davidngy/OrderSystem)** started with my family's experience using ordering systems in restaurants. Say someone at table four orders another drink. Does the app need a new order, or just another item on the open one? That's a small decision you can follow from the table route down to the database.
+### C · Under the hood
 
-## Worth a look
+- **[Libft](https://github.com/davidngy/Libft)** — My own string, memory and linked-list functions. Try copying overlapping bytes by hand and `memmove` starts to make sense.
+- **[get_next_line](https://github.com/davidngy/get_next_line)** — One line per call. The interesting bit is keeping the bytes that came *after* the newline.
+- **[Push_swap](https://github.com/davidngy/42-common-core#push_swap)** — Two stacks, 500 integers and about 11,700 moves in one batch of runs. Where do all those moves go?
 
-- **[Libft](https://github.com/davidngy/Libft)** is my C library from 42. A small place to start is [`ft_memmove`](https://github.com/davidngy/Libft/blob/main/ft_memmove.c). When the source and destination overlap, the direction you copy in matters.
-- **[TerminalPortfolio](https://github.com/davidngy/TerminalPortfolio)** is a portfolio with a prompt. Type `help` to get your bearings or `projects` to look around.
-- **[Chirpy](https://github.com/davidngy/Chirpy)** is a TypeScript API I built in a Boot.dev course. You can follow a short post from an HTTP request to a row in PostgreSQL.
+### Python · In the garden
+
+- **[Growing Code](https://github.com/davidngy/growing-code)** — Tiny garden programs. One counts the days until harvest twice, first with a loop, then with recursion.
+- **[Code Cultivation](https://github.com/davidngy/code-cultivation)** — The garden moves into classes and objects. What should a plant remember about itself?
+
+[Explore the curriculum, code and benchmark notes →](https://github.com/davidngy/42-common-core)
+
+## Outside 42
+
+**[OrderSystem](https://github.com/davidngy/OrderSystem)** grew out of my family's experience with restaurant software. Someone at table four orders another drink. How does it end up on the right open order?
+
+**[TerminalPortfolio](https://github.com/davidngy/TerminalPortfolio)** is my portfolio with a prompt. Type `projects` to look around. **[Chirpy](https://github.com/davidngy/Chirpy)** is a short-post API I built in a Boot.dev course.
